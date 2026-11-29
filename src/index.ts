@@ -214,7 +214,7 @@ server.registerTool(
       "Get posts from public Facebook Pages. Returns one row per post with date, text, reactions, comments, shares, media type, and link.",
     annotations: {
       title: "Get Facebook Page posts",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
