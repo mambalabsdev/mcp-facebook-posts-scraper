@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Facebook Posts Scraper actor on Apify. Public F
 
 ## What it does
 
-Takes public Facebook Page names or addresses and returns one row per post with date, text, reactions, comments, shares, media type, and link.
+Takes public Facebook Page names or addresses and returns one row per post with date, text, reactions, comments, shares, an engagement total, hashtags, days since the previous post, media type, and link.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
